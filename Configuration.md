@@ -4,7 +4,7 @@ General configuration information: [link](https://github.com/AustereTony-MCMods/
 
 File structure:
 
-![](https://github.com/AustereTony-MCMods/Oxygen-Store/blob/info/wiki/images/config_structure.png)
+![](https://github.com/AustereTony-MCMods/Oxygen-Store/blob/info/wiki/images/store_config.png)
 
 Parameters:
   Client
