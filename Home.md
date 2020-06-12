@@ -10,7 +10,7 @@ _Required on server and client_
 
   - Using any digital currency supported by Oxygen
 
-  - Selling sets blocks and items
+  - Selling sets of blocks and items
  
   - Selling console commands execution
 
