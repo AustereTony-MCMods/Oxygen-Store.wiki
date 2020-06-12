@@ -7,6 +7,7 @@ File structure:
 ![](https://github.com/AustereTony-MCMods/Oxygen-Store/blob/info/wiki/images/store_config.png)
 
 Parameters:
+
   Client
   - "enable_store_menu_key" [boolean] - enable the "open store menu" key
 
