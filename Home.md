@@ -2,11 +2,13 @@
 
 ***RU version: [link](https://github.com/AustereTony-MCMods/Oxygen-Store/wiki/Home-RU)***
 
-An advanced store with a convenient interface and easy configuration through the JSON config. As goods, sets of items, console commands or scripts (TypeScript, JavaScript, Groovy) can be used. Players can buy goods for themselves or as a gift.
+An advanced store with an endless supply of resources, convenient interface and easy configuration through the JSON config. As goods, sets of items, console commands or scripts (TypeScript, JavaScript, Groovy) can be used. Players can buy goods for themselves or as a gift.
 
 _Required on server and client_
 
 **Features:**
+
+  - Using any digital currency supported by Oxygen
 
   - Selling sets blocks and items
  
