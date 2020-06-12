@@ -57,11 +57,11 @@ If you want to remove the offer from sale, set the value to "false". This will h
 
 If the product can be bought as a gift to another player, set to "true".
 
-**"max_purchases"** (число типа int) - maximum number of transactions for the purchase of goods for one player
+**"max_purchases"** (int) - maximum number of transactions for the purchase of goods for one player
 
 The value "- 1" means no restrictions. When the limit of purchases is exhausted, the player will not be able to buy the goods for himself, as a gift or receive the goods as a gift.
 
-**"purchase_cooldown"** (число типа int) - cooldown in seconds
+**"purchase_cooldown"** (int) - cooldown in seconds
 
 A value of "0" means no cooldown. During the cooldown, the player will not be able to buy the goods for himself, as a gift or accept the goods as a gift.
 
