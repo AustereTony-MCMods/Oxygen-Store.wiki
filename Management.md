@@ -55,7 +55,7 @@ If you want to remove the offer from sale, set the value to "false". This will h
 
 **"can_be_gifted"** (boolean) - opportunity to buy goods as a gift
 
-If the product can be bought as a gift to another player, set to "true".
+If the offer can be bought as a gift to another player, set to "true".
 
 **"max_purchases"** (int) - maximum number of transactions for the purchase of goods for one player
 
