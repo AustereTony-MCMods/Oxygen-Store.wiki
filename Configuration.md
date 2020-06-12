@@ -40,4 +40,4 @@ Parameters:
 
   - "advanced_logging" [boolean] - advanced operations logging 
 
-     If active, every purchase operation in the shop will be logged.
+     If active, every purchase operation in the store will be logged.
