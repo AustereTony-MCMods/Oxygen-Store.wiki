@@ -19,6 +19,10 @@ _Требуется на сервере и клиенте_
 ### Управление Магазином
 
 Информация: [ссылка](https://github.com/AustereTony-MCMods/Oxygen-Store/wiki/Management-RU)
+
+### Использование
+
+Информация: [ссылка](https://github.com/AustereTony-MCMods/Oxygen-Store/wiki/Usage-RU)
   
 ### Навигация
 
