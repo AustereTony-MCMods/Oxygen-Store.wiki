@@ -16,7 +16,7 @@ There is also a privilege "store:storeAccess" [1700] (boolean) that controls acc
 
 Purchases are made in the store menu in the "Offers" section. If items are used as goods, they will be added to the player’s inventory immediately after purchase. In this case, the purchase will be made only if the player in the inventory has as many (or more) free slots as there are various products in the transaction.
 
-There may be restrictions on purchases in the form of an individual limit on purchases of one product per player or cooldown upon purchase (see the [Store Management](https://github.com/AustereTony-MCMods/Oxygen-Store/wiki/Management)). The limit and cooldown applies to gifts from other players.
+There may be restrictions on purchases in the form of an individual limit on purchases of one product per player or cooldown upon purchase (see the [Store Management](https://github.com/AustereTony-MCMods/Oxygen-Store/wiki/Management), "max_purchases" and "purchase_cooldown"). The limit and cooldown applies to gifts from other players.
 
 ### Gifts
 
