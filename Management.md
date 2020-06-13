@@ -129,7 +129,7 @@ The texture should be located in the ".minecraft/config/oxygen/data/server/store
 
 * "tooltip" (string) - tooltip or text that is displayed on hover
 
-* To wrap text on the next line, use the delimiter "\n".
+To wrap text on the next line, use the delimiter "\n".
 
 **"goods"** (JSON element) - information about items/"services" that the player receives when purchasing goods
 
@@ -162,6 +162,8 @@ Structure:
 **SCRIPT (JavaScript, TypeScript и Groovy executable script)**
 
 The script should be located in the ".minecraft/config/oxygen/data/server/store/offers/scripts/" folder. Scripts can be located in subfolders, then the name must additionally contain a directory (eg. "misc/misc_1.ts"). The script should return boolean "true" on successful execution to successfully complete the purchase operation.
+
+_Note: Script support is provided by the Scripting Adapter (WIP) add-ons, however Core has a built-in adapter for ECMAScript (TypeScript, JavaScript) and to activate it you need to set the value "enable_ecmascript_adapter: true" in the config "core.json"._
 
 Structure:
 
