@@ -21,6 +21,10 @@ _Required on server and client_
 ### Store Management
 
 Information: [link](https://github.com/AustereTony-MCMods/Oxygen-Store/wiki/Management)
+
+### Usage
+
+Information: [link](https://github.com/AustereTony-MCMods/Oxygen-Store/wiki/Usage)
   
 ### Navigation
 
