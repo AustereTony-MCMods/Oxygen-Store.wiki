@@ -71,7 +71,7 @@ The widget can be of two sizes: "BIG" (large, 170 by 56 pixels) and "SMALL" (sma
 
 **"widget_texture"** (string) - widget texture name
 
-Each ofer can have a unique widget (background) texture. The texture should be located in the ".minecraft/config/oxygen/data/server/store/offers/textures/" folder. Textures can be located in subfolders, then the name must additionally contain a directory (eg. "weapon/weapon_pack_1.png").
+Each ofer can have a unique widget (background) texture. The texture should be located in the ".minecraft/config/oxygen/data/server/store/offers/textures/" folder. Textures can be located in subfolders, then the name must additionally contain a directory (eg. "weapon/weapon_pack_1.png"). If there is no file, the standard texture "MISSING_TEXTURE" will be used.
 
 **"goods_icons"** (array of JSON objects) - product information icons
 
@@ -125,7 +125,7 @@ Coordinates are set manually, this allows you to place icons on the widget anywh
 
 * "icon" (string) - icon texture name
 
-The texture should be located in the ".minecraft/config/oxygen/data/server/store/offers/textures/" folder. Textures can be located in subfolders, then the name must additionally contain a directory (eg. "icons/icon_64x64.png").
+The texture should be located in the ".minecraft/config/oxygen/data/server/store/offers/textures/" folder. Textures can be located in subfolders, then the name must additionally contain a directory (eg. "icons/icon_64x64.png"). If there is no file, the standard texture "MISSING_TEXTURE" will be used.
 
 * "tooltip" (string) - tooltip or text that is displayed on hover
 
