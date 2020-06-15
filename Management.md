@@ -13,6 +13,8 @@ An example of a JSON file structure for describing offers in a store:
 
 The offers configuration file is an array of JSON objects, where each object contains information about one offer. The Store will try to download the contents of all JSON files in the ".minecraft/config/oxygen/data/server/store/offers/" folder (including subfolders), so it is proposed to create a separate file for each offers category for convenience.
 
+To reload data during the game, you can use the command "/oxygenop store -reload-offers", be sure to update **"version_id"** of edited offer first.
+
 ### Offer Description
 
 Each item is represented by a separate JSON object.
