@@ -15,7 +15,7 @@ The offers configuration file is an array of JSON objects, where each object con
 
 To reload data during the game, you can use the command "/oxygenop store -reload-offers", be sure to update **"version_id"** of edited offer first.
 
-Note: the order of offers in the store depends on their order in the config.
+_Note: the order of offers in the store depends on their order in the config_
 
 ### Offer Description
 
