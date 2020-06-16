@@ -15,6 +15,8 @@ The offers configuration file is an array of JSON objects, where each object con
 
 To reload data during the game, you can use the command "/oxygenop store -reload-offers", be sure to update **"version_id"** of edited offer first.
 
+Note: the order of offers in the store depends on their order in the config.
+
 ### Offer Description
 
 Each item is represented by a separate JSON object.
@@ -73,7 +75,7 @@ The widget can be of two sizes: "BIG" (large, 170 by 56 pixels) and "SMALL" (sma
 
 **"widget_texture"** (string) - widget texture name
 
-Each ofer can have a unique widget (background) texture. The texture should be located in the ".minecraft/config/oxygen/data/server/store/offers/textures/" folder. Textures can be located in subfolders, then the name must additionally contain a directory (eg. "weapon/weapon_pack_1.png"). If there is no file, the standard texture "MISSING_TEXTURE" will be used.
+Each offer can have a unique widget (background) texture. The texture should be located in the ".minecraft/config/oxygen/data/server/store/offers/textures/" folder. Textures can be located in subfolders, then the name must additionally contain a directory (eg. "weapon/weapon_pack_1.png"). If there is no file, the standard texture "MISSING_TEXTURE" will be used.
 
 **"goods_icons"** (array of JSON objects) - product information icons
 
@@ -156,6 +158,8 @@ The data of any item can be obtained in the game with the chat command "/oxygenc
 **COMMAND (set of commands for console execution)**
 
 A set of commands is represented as an array of strings. Commands must begin with a slash "/". Pointers: "@p" is the player’s nickname, "@pX" is the player’s coordinate in X, "@pY" is the player’s coordinate in Y, "@pZ" is the player’s coordinate in Z, "@dim" - dimension id.
+
+_Note: some commands require command blocks to be enabled._
 
 Structure:
 
